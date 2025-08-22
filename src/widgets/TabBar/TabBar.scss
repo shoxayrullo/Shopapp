@@ -1,0 +1,37 @@
+.tabbar {
+  height: 100%;
+  border-right: 1px solid #D4D6E0;
+  padding: 30px;
+}
+
+.tabbar__list {
+  margin-top: 46px;
+  display: flex;
+  flex-direction: column;
+  gap: 35px;
+}
+
+.tabbar__list-link {
+  display: flex;
+  gap: 10px;
+  flex-direction: row;
+  align-items: center;
+  font-weight: 600;
+  font-size: 16px;
+  color: #000;
+
+  &--active {
+
+    color: #f84b06;
+    // стили для активной ссылки
+  }
+}
+
+.tabbar__list-link-counts {
+
+  padding: 3px 7px;
+  border-radius: 100%;
+  text-align: center;
+  background: #fe420e;
+  color: white;
+}

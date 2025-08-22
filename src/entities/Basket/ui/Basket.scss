@@ -1,0 +1,108 @@
+.cards {
+    display: flex;
+    gap: 27px;
+    flex-direction: column;
+    padding: 40px;
+
+    h1 {
+        text-transform: uppercase;
+    }
+
+    
+}
+
+.card {
+    width: 700px;
+    height: 82px;
+    display: flex;
+    justify-content: space-between;
+
+    &__img img {
+        width: 82px;
+        height: 82px;
+        box-shadow: 0 8px 25px 0 rgba(224, 219, 196, 0.9);
+    }
+
+    &__name h3 {
+        font-weight: 600;
+        font-size: 18px;
+        color: #000;
+    }
+
+    &__name {
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    &__name p {
+        font-weight: 600;
+        font-size: 16px;
+        color: #fe724c;
+    }
+
+    &__component {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+    }
+
+    &__counter {
+        display: flex;
+        gap: 5px;
+        align-items: center;
+
+        &-count {
+            font-weight: 600;
+            font-size: 16px;
+            color: #000;
+        }
+    }
+
+    &__delete button {
+        transform: rotate(45deg);
+        display: inline-block;
+        font-size: 40px;
+        line-height: 1;
+        color: red;
+        border: none;
+    }
+
+    &__summ {
+        width: 700px;
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+
+        h1,
+        h3,
+        p {
+            display: flex;
+            justify-content: space-between;
+            font-weight: 400;
+            font-size: 16px;
+            color: #000
+        }
+
+        a {
+            padding: 20px 50px;
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.08em;
+            tab-size: 15px;
+            color: #fff;
+            background: #fe724c;
+            border: none;
+            margin: 0 auto;
+            margin-top: 40px;
+            border-radius: 28px;
+        }
+    }
+
+}
+
+.rotate {
+    border: 1px solid #f1f2f3;
+    width: 525px;
+    height: 0px;
+}

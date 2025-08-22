@@ -1,0 +1,29 @@
+.primary-label {
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+  width: 100%;
+  gap: 5px;
+
+  & span {
+    font-weight: 400;
+    font-size: 17px;
+    color: #c4c4c4;
+  }
+
+  & input {
+    box-shadow: 15px 20px 45px 0 rgba(233, 233, 233, 0.25);
+    background: #fff;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    width: 100%;
+    padding: 20px;
+    font-weight: 400;
+    font-size: 17px;
+    color: #c4c4c4;
+
+    &::placeholder {
+      color: #c4c4c4;
+    }
+  }
+}

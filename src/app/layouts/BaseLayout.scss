@@ -1,0 +1,15 @@
+.base_layout__wrapper {
+    display: grid;    
+    grid-template-columns: 360px 1fr;
+}
+.base_layout_tabbar{
+  position: sticky; /* или fixed */
+  top: 0;
+  height: 100vh;
+}
+.base_layout_content{
+
+    flex: 1; /* занимает всё оставшееся пространство */
+    overflow-y: auto; /* скролл только у правой части */
+
+  }

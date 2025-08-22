@@ -1,0 +1,37 @@
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  &__avatar {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+    background: #FFC529;
+    cursor: pointer;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+
+    img {
+      min-height: 90px;
+      max-width: 90px;
+      object-fit: cover;
+    }
+  }
+
+  & h2 {
+    font-family: 'Montserrat';
+    font-weight: 700;
+    font-size: 20px;
+    color: #000;
+    margin-top: 20px;
+  }
+
+  & a {
+    font-family: 'Montserrat';
+    font-weight: 400;
+    font-size: 14px;
+    color: #9ea1b1;
+  }
+}

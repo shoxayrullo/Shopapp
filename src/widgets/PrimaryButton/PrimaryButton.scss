@@ -1,0 +1,19 @@
+.primary-button {
+    padding: 20px 0;
+    box-shadow: 0 10px 40px 0 rgba(122, 129, 190, 0.16);
+    background: #fe724c;
+    border-radius: 28px;
+    width: 100%;
+    max-width: 248px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    & span {
+        font-weight: 600;
+        font-size: 15px;
+        text-transform: uppercase;
+        text-align: center;
+        color: #fff;
+    }
+}

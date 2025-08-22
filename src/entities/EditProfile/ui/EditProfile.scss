@@ -1,0 +1,33 @@
+h1 {
+    font-weight: 600;
+    font-size: 32px;
+    line-height: 120%;
+    color: #000;
+}
+.image-upload {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.upload-box {
+  width: 100px;
+  height: 100px;
+  border: 2px dashed #ccc;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+  img {
+    max-width: 100%;
+    max-height: 100%;
+    object-fit: cover;
+  }
+  .plus {
+    font-size: 2rem;
+    color: #999;
+    font-weight: bold;
+  }
+}
